@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>The Wall — A Photo Gallery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <p class="eyebrow">No. 01 — Curated Photography</p>
+    <h1 class="wordmark">The Wall</h1>
+    <p class="subhead">A small room of pictures worth stopping for.</p>
+  </header>
+
+  <!-- ===== FILTER CHIPS ===== -->
+  <nav class="filters" aria-label="Filter by category">
+    <button class="chip is-active" data-filter="all">All</button>
+    <button class="chip" data-filter="nature">Nature</button>
+    <button class="chip" data-filter="urban">Urban</button>
+    <button class="chip" data-filter="people">People</button>
+    <button class="chip" data-filter="animals">Animals</button>
+  </nav>
+
+  <!-- ===== GALLERY GRID ===== -->
+  <main class="gallery" id="gallery">
+    <!-- Cards are injected by script.js -->
+  </main>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous image">‹</button>
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Next image">›</button>
+
+    <figure class="lb-frame">
+      <img id="lbImage" src="" alt="" />
+      <figcaption>
+        <span id="lbTitle" class="lb-title"></span>
+        <span id="lbMeta" class="lb-meta"></span>
+      </figcaption>
+    </figure>
+
+    <span class="lb-count" id="lbCount"></span>
+  </div>
+
+  <footer class="site-footer">
+    <p>The Wall — built with HTML, CSS &amp; vanilla JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
